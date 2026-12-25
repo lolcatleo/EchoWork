@@ -1,9 +1,4 @@
-# Echo Client — front-end demo clone
-
-A front-end-only recreation of the echoclient.net design, built for demonstration.
-
-**Every plan is $0.00, and no payments are processed.** No payment provider (Stripe, PayPal, OxaPay or any other) is connected. The site never asks for payment details. "Continue to payment" shows a processing state and then a demo notice. It does not redirect, create a checkout or make any network request.
-
+# Echo client that was made 100% with claude 
 ## Run
 
 ```bash
